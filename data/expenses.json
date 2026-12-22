@@ -1,0 +1,26 @@
+[
+    {
+        "id": "6b2abd98837a5",
+        "title": "lunch",
+        "amount": 1300,
+        "category": "Food",
+        "date": "2026-12-24",
+        "description": ""
+    },
+    {
+        "id": "6b2abdd6d2a34",
+        "title": "bus",
+        "amount": 45,
+        "category": "Transport",
+        "date": "2026-12-08",
+        "description": ""
+    },
+    {
+        "id": "6b2ad34483639",
+        "title": "clothes",
+        "amount": 12000,
+        "category": "Shopping",
+        "date": "2026-12-25",
+        "description": ""
+    }
+]
